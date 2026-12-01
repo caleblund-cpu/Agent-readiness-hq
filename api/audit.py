@@ -4712,6 +4712,7 @@ class handler(BaseHTTPRequestHandler):
             "blog-aeo-feedback-loop.html": "text/html; charset=utf-8",
             "blog-answer-optimization-new-seo.html": "text/html; charset=utf-8",
             "blog-seo-agent-economy.html": "text/html; charset=utf-8",
+            "blog-cloudflare-agent-search.html": "text/html; charset=utf-8",
             "blog-seo-vs-aeo.html": "text/html; charset=utf-8",
             "blog-yelp-agent-access.html": "text/html; charset=utf-8",
             "blog-musk-agent-first-amazon.html": "text/html; charset=utf-8",
